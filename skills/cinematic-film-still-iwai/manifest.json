@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "slug": "cinematic-film-still-iwai",
+  "name": "Wibi Style · 电影剧照大片·岩井俊二版",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/cinematic-film-still-iwai",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/cinematic-film-still-iwai",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/cinematic-film-still-iwai",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/cinematic-film-still-iwai/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "先发一张你想做成「岩井俊二版高调清透电影剧照」的照片给我吧～",
+      "日常车站、咖啡馆、对镜自拍或车窗随手拍都很出片；我会保留原图人物和真实场景，只做 90 年代日式夏日过曝日光重打光、淡青白柔光晕、35mm 胶片颗粒与 2.39:1 宽银幕重构框。",
+      "底部黑边的电影对白字幕是可替换槽位：你有想写的台词就随图发我，不写的话我按画面氛围替你现配一句。"
+    ],
+    "received": [
+      "照片收到啦～我会严格保留你原本的五官神态与真实场景，做成岩井俊二版高调清透 35mm 宽银幕电影剧照。",
+      "如果你已经附了想放进底部黑边的电影对白字幕，我会逐字排入；没写就直接按画面情绪现配一句并马上开始。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/电影剧照大片/02_提示词/98_线上版-岩井俊二.md",
+    "source_sha256": "95671a3f7b8163fc50a096b401a993e233581f77e6eab05581793f2ad3dc7d97"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 0
+  },
+  "references": [],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/cinematic-film-still-iwai/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": false,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [],
+    "bundled_third_party_assets": []
+  }
+}
