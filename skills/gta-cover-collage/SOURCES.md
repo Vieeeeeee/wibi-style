@@ -2,7 +2,7 @@
 
 | 内容 | 来源 | 版权状态 |
 | --- | --- | --- |
-| `SKILL.md`、`references/style-prompt.md` 与 `references/community.md` | 当前项目已验收规则与统一社群规范，源文件 SHA-256：`856d71e33a9f0ab803dcc4a30b740ce4de953063c510b7eb73cac58a03544213` | © 2026 @威比 Hunter Wei.，按 LICENSE 授权 |
+| `SKILL.md`、`references/style-prompt.md` 与 `references/community.md` | 当前项目已验收规则与统一社群规范，源文件 SHA-256：`f41be726cade8f279fd4649a6a5b94339972cbd95387d5d1c5fd848d4817939f` | © 2026 @威比 Hunter Wei.，按 LICENSE 授权 |
 | `scripts/check_update.py` | 无遥测更新检查 | © 2026 @威比 Hunter Wei.，MIT License |
 | `scripts/show_skill_info.py` | 安装作者卡、每对话欢迎卡与署名完整性检查 | © 2026 @威比 Hunter Wei.，MIT License |
 | `scripts/community_info.py` | 只读获取官方仓库的当前交流群入口并把当前二维码下载到本地，不上传照片或使用数据 | © 2026 @威比 Hunter Wei.，MIT License |
