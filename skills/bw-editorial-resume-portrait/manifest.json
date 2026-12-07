@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "slug": "bw-editorial-resume-portrait",
+  "name": "Wibi Style · 黑白极简职业肖像",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/bw-editorial-resume-portrait",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/bw-editorial-resume-portrait",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/bw-editorial-resume-portrait",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/bw-editorial-resume-portrait/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "先发一张清晰的单人正面或半身照片给我吧～证件照、日常自拍或生活随拍都可以，原图戴眼镜也没问题。",
+      "我会保留你的真实五官、年龄感与原有眼镜，自动换成深色剪裁西装和黑色高领，用 45° 侧身与高反差银盐塑光拍成 3:4 黑白杂志感职业肖像。"
+    ],
+    "received": [
+      "照片收到啦～我会严格保留你原本的五官神态与特征，清理背景和随身杂物，直接按 45° 侧身 3/4 侧颜与高反差黑白银盐影调拍成 3:4 职业肖像。",
+      "这款风格无需额外参考图，我现在就开始为你生成。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/黑白极简职业肖像/02_提示词/98_线上版.md",
+    "source_sha256": "135bb1f215b8de26ee5b7bc7defe21327544b7f7a21da1669a7ee70005733353"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 0
+  },
+  "references": [],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/bw-editorial-resume-portrait/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": false,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [],
+    "bundled_third_party_assets": []
+  }
+}
