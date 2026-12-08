@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "wind-swept-long-exposure",
+  "name": "Wibi Style · 风掠慢门摄影",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/wind-swept-long-exposure",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/wind-swept-long-exposure",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/wind-swept-long-exposure",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/wind-swept-long-exposure/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "发一张想拍出流动速度感的照片给我吧～街拍、旅行打卡、奔跑骑行或日常人像都很合适。",
+      "我会保留你清晰可辨的脸部与眼神，给背景和衣摆加上由远及近的三层慢门追焦拖影，拍成柔和胶片感的 1:1 风掠瞬间。"
+    ],
+    "received": [
+      "照片收到啦～我会顺着画面的视线或动作确定主运动方向，保持人物面部相对清晰，让环境与衣料化作有层次的慢门光影拖尾。",
+      "3 张慢门追焦参考图已内置，我现在就开始出片。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/风掠慢门摄影/02_提示词/98_线上版.md",
+    "source_sha256": "30b1fa65de1717147ec40ab00c2cc475197eaa4b48d78e29409ac36410ed7ea5"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 3
+  },
+  "references": [
+    {
+      "file": "assets/references/reference-01.jpg",
+      "source": "01_风格参考/01_骑马追焦.jpg",
+      "source_sha256": "4d5f1b94765dd60cbf588c52e62c5ce7a591dbc010fd9e630a322651923789d9"
+    },
+    {
+      "file": "assets/references/reference-02.jpg",
+      "source": "01_风格参考/02_奔跑羊群.jpg",
+      "source_sha256": "acd1bd3f0589d0002b51627f79326109de2fff13161b185030ca9a826f432ec9"
+    },
+    {
+      "file": "assets/references/reference-03.jpg",
+      "source": "01_风格参考/03_草地舞者.jpg",
+      "source_sha256": "5a9d47739bbe4e8cfd63a1e8e804ecb5cb5164d6edd8bbede9dfd4ecde2d8419"
+    }
+  ],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/wind-swept-long-exposure/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": true,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [
+      "assets/references/reference-01.jpg",
+      "assets/references/reference-02.jpg",
+      "assets/references/reference-03.jpg"
+    ],
+    "bundled_third_party_assets": []
+  }
+}
