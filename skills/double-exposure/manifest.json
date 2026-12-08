@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "double-exposure",
+  "name": "Wibi Style · 海面日落双重曝光",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/double-exposure",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/double-exposure",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/double-exposure",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/double-exposure/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "先发一张单人轮廓清楚的肖像或半身照片给我吧～背景简洁或侧逆光的照片融合效果尤其自然。",
+      "我会保留你的面部身份与轮廓，把你和宁静海面、远岛以及粉橙日落叠合成一张带 35mm 胶片颗粒与水面倒影的双重曝光电影静帧。"
+    ],
+    "received": [
+      "照片收到啦～我会保留你的脸型、发型与姿态轮廓，让下半身自然融入日落海面的水面倒影，调出青蓝阴影与珊瑚粉高光的柔焦电影感。",
+      "2 张双重曝光参考图已内置，我现在就开始为你叠合出片。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/双重曝光/02_提示词/98_线上版.md",
+    "source_sha256": "4c053020cfdacc7e82d89d2ae4de65c8a02029a4c5e01ca424782dd99ab9d447"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 2
+  },
+  "references": [
+    {
+      "file": "assets/references/reference-01.jpg",
+      "source": "01_风格参考/01_海面日落参考.jpg",
+      "source_sha256": "c5f46e9ffae6ef69ecdf8b1cc21cedc092e1271360ad82e5dc4c3688f602230b"
+    },
+    {
+      "file": "assets/references/reference-02.jpg",
+      "source": "01_风格参考/02_双重曝光参考.jpg",
+      "source_sha256": "911fd2d65e8f2708cb0b068e31dbea8e9e4f7a7ff0d80e730d08f0ab2e532ac7"
+    }
+  ],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/double-exposure/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": true,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [
+      "assets/references/reference-01.jpg",
+      "assets/references/reference-02.jpg"
+    ],
+    "bundled_third_party_assets": []
+  }
+}
