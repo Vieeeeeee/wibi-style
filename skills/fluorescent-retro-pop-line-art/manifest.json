@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "fluorescent-retro-pop-line-art",
+  "name": "Wibi Style · 荧光复古波普线稿",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/fluorescent-retro-pop-line-art",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/fluorescent-retro-pop-line-art",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/fluorescent-retro-pop-line-art",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/fluorescent-retro-pop-line-art/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "发一张主体明确的照片给我吧～人物、合照、宠物、美食、产品或街景都可以。",
+      "我会用利落的深墨轮廓线和高饱和亮黄、洋红、青绿、紫色大色块，把原图重新配色绘成 80–90 年代未来复古波普海报插画。"
+    ],
+    "received": [
+      "照片收到啦～我会提取画面里的核心人物、动作与道具关系，彻底去掉写实光影，用纯色分区与荧光撞色重绘成 1:1 复古波普线稿插画。",
+      "2 张波普风格参考图已内置，我现在直接开始绘制。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/荧光复古波普线稿/02_提示词/98_线上版.md",
+    "source_sha256": "df277fbd86c90ce45046927167f233d14c9bef8e9c0d46f066720bcaa7f3e7ed"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 2
+  },
+  "references": [
+    {
+      "file": "assets/references/reference-01.jpeg",
+      "source": "01_风格参考/HNx-A05WoAIfwHu.jpeg",
+      "source_sha256": "d6ae51ee1b8d9937c20b6fcdafdde98fee840a37de383bdabf8f2c46509fee75"
+    },
+    {
+      "file": "assets/references/reference-02.jpeg",
+      "source": "01_风格参考/HNx-B5kX0AIyRt5.jpeg",
+      "source_sha256": "f2fa3a582a1a478574ff6538f74a409e69fcc61f1ba02f651a0e912257d5bf4e"
+    }
+  ],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/fluorescent-retro-pop-line-art/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": true,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [
+      "assets/references/reference-01.jpeg",
+      "assets/references/reference-02.jpeg"
+    ],
+    "bundled_third_party_assets": []
+  }
+}
