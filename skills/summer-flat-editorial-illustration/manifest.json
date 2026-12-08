@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "summer-flat-editorial-illustration",
+  "name": "Wibi Style · 盛夏平面编辑插画",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/summer-flat-editorial-illustration",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/summer-flat-editorial-illustration",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/summer-flat-editorial-illustration",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/summer-flat-editorial-illustration/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "发一张单人半身照、自拍或夏日随手拍给我吧～发型、眼镜、帽子或小道具都会成为画面亮点。",
+      "我会把整张图重绘为纯二维的 1:1 盛夏杂志编辑插画，衣服换成高饱和撞色的植物花纹，并覆上均匀 Risograph 印刷颗粒。"
+    ],
+    "received": [
+      "照片收到啦～我会保留你的神态轮廓与标志性配饰，把五官极简化、服饰重绘为繁复手绘植物几何纹样，做成清透撞色的夏日平面插画。",
+      "2 张插画风格参考图已内置，我现在就开始绘制。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/平面插画盛夏绘prompt/02_提示词/98_线上版.md",
+    "source_sha256": "41429259e8f4d2e5e722cd3c1d6daaa10fea9542738e4c7bd4f1c620547775b0"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 2
+  },
+  "references": [
+    {
+      "file": "assets/references/reference-01.jpg",
+      "source": "01_风格参考/01_盛夏插画参考.jpg",
+      "source_sha256": "f2172e27f063fe3d71ca71c14603985cc1f0174bf6b56c3c3ac8494bc938d919"
+    },
+    {
+      "file": "assets/references/reference-02.jpg",
+      "source": "01_风格参考/02_盛夏插画参考.jpg",
+      "source_sha256": "f2728d34927238165fdec547764699aeecdb34daab7458765042aa8cbcf61ee7"
+    }
+  ],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/summer-flat-editorial-illustration/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": true,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [
+      "assets/references/reference-01.jpg",
+      "assets/references/reference-02.jpg"
+    ],
+    "bundled_third_party_assets": []
+  }
+}
