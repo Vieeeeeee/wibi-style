@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "coarse-oil-pastel-portrait",
+  "name": "Wibi Style · 粗粒油画棒人像",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/coarse-oil-pastel-portrait",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/coarse-oil-pastel-portrait",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/coarse-oil-pastel-portrait",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/coarse-oil-pastel-portrait/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "发一张脸型、发型或配饰特征清楚的单人近照（或宠物大头照）给我吧～",
+      "我会用粗粝油画棒和粉蜡纸肌理，把你重绘成泡泡糖粉底色的 1:1 儿童绘本风大头肖像。"
+    ],
+    "received": [
+      "照片收到啦～我会保留你的脸型、发型和眼镜等标志性特征，用松散的粗粒蜡笔笔触和亮色点缀画在柔和粉色纸面上。",
+      "这款风格已内置油画棒参考图，我现在直接为你出图。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/粗粒油画棒/02_提示词/98_线上版.md",
+    "source_sha256": "9a107a2ca69c65dfc143af59939b2b1066b3eaba3eed76c64f6ac8f750329557"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 1
+  },
+  "references": [
+    {
+      "file": "assets/references/reference-01.png",
+      "source": "01_风格参考/01_油画棒参考.png",
+      "source_sha256": "0134ef37af33b0f76074a8829e8169343333a77fd5985b18a4683f7b411712e1"
+    }
+  ],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/coarse-oil-pastel-portrait/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": true,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [
+      "assets/references/reference-01.png"
+    ],
+    "bundled_third_party_assets": []
+  }
+}
