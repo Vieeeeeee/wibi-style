@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "slug": "indigo-classical-engraving",
+  "name": "Wibi Style · 靛蓝古典版画",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/indigo-classical-engraving",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/indigo-classical-engraving",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/indigo-classical-engraving",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/indigo-classical-engraving/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "发一张街拍、生活纪实、人物互动或静物照片给我吧～有故事感的抓拍效果尤其好。",
+      "我会保留真实比例与叙事细节，用疏朗克制的深靛蓝古典刻线转印在暖象牙白厚棉纸上。"
+    ],
+    "received": [
+      "照片收到啦～我会提取画面里最核心的人物动作、道具与现场空间，用清晰的深靛蓝版画刻线与充足纸白留白来重绘。",
+      "4 张古典版画参考图已内置，我现在直接开始刻画。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/靛蓝古典版画/02_提示词/98_线上版.md",
+    "source_sha256": "b354021736a1b2b8308d3a7c418befeed8bd9ee5b0af147605d23724458d0fe7"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 4
+  },
+  "references": [
+    {
+      "file": "assets/references/reference-01.jpg",
+      "source": "01_风格参考/HJPwbZUXIAAKtxg.jpg",
+      "source_sha256": "246b9caf6346434ef91569072be4644baa4b5317cf54beaca503ef1464541230"
+    },
+    {
+      "file": "assets/references/reference-02.jpg",
+      "source": "01_风格参考/HJPwcVXXkAAS8EY.jpg",
+      "source_sha256": "69001bb930186adcee5e4c258481cc0a0c0d73dc510455301a739a36ac5cf2b4"
+    },
+    {
+      "file": "assets/references/reference-03.jpg",
+      "source": "01_风格参考/HJPwsndXwAAg3gG.jpg",
+      "source_sha256": "115eb05f58bbf0fbfc297289f1ef0b9333d9962c161918ef367349568ac4b237"
+    },
+    {
+      "file": "assets/references/reference-04.jpg",
+      "source": "01_风格参考/HJPwuDyXkAAjFtY.jpg",
+      "source_sha256": "422e11c25d623f72d20a8cb7cabb0c4d48bd330a143263f16c3f4ba537939695"
+    }
+  ],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/indigo-classical-engraving/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": true,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [
+      "assets/references/reference-01.jpg",
+      "assets/references/reference-02.jpg",
+      "assets/references/reference-03.jpg",
+      "assets/references/reference-04.jpg"
+    ],
+    "bundled_third_party_assets": []
+  }
+}
