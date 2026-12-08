@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "pastel-neon-soft-sculpture-portrait",
+  "name": "Wibi Style · 粉彩荧光软塑人像",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/pastel-neon-soft-sculpture-portrait",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/pastel-neon-soft-sculpture-portrait",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/pastel-neon-soft-sculpture-portrait",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/pastel-neon-soft-sculpture-portrait/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "发一张面部、发型或帽子眼镜等配饰清楚的单人照片给我吧～坐姿、手势或拿着小道具都很适合。",
+      "我会把你捏成 1:1 浅鲑粉背景上的哑光软胶雕塑角色，用柠檬黄、群青蓝和亮红等高饱和大色块重组剪影。"
+    ],
+    "received": [
+      "照片收到啦～我会维持你原本的景别、动作和关键配饰，把人物重塑成带手工捏痕与肥厚体块的粉彩软塑人偶肖像。",
+      "3 张软塑风格参考图已内置，我现在就开始捏造。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/粉彩荧光软塑人像/02_提示词/98_线上版.md",
+    "source_sha256": "07b85b18f4a760367e83e9b5f0221c6900a1c16a2fbf1721b4c737570e0c7d3c"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 3
+  },
+  "references": [
+    {
+      "file": "assets/references/reference-01.jpg",
+      "source": "01_风格参考/01.jpg",
+      "source_sha256": "6cbc0d7488362d5dcffb861222cc08062569c13adf1a8456fc2bed3309842342"
+    },
+    {
+      "file": "assets/references/reference-02.jpg",
+      "source": "01_风格参考/02.jpg",
+      "source_sha256": "c89c40bae1209f07f1dc6edceb69ee07573be70dc8c4bc726d91e343a2673880"
+    },
+    {
+      "file": "assets/references/reference-03.jpg",
+      "source": "01_风格参考/03.jpg",
+      "source_sha256": "3d87620751b7475202217d1308f1acf88171dff751f9691c34f8c5edfef4aa58"
+    }
+  ],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/pastel-neon-soft-sculpture-portrait/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": true,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [
+      "assets/references/reference-01.jpg",
+      "assets/references/reference-02.jpg",
+      "assets/references/reference-03.jpg"
+    ],
+    "bundled_third_party_assets": []
+  }
+}
