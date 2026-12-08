@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "slug": "kawaii-pixelcore-y2k",
+  "name": "Wibi Style · 糖果像素 Y2K 大片",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/kawaii-pixelcore-y2k",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/kawaii-pixelcore-y2k",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/kawaii-pixelcore-y2k",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/kawaii-pixelcore-y2k/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "先发一张单人照片给我吧～自拍、半身或全身穿搭照都可以，五官和神态清楚就行。",
+      "我会保留你的脸型与眼神气质，重新造型成原宿 Decora × Y2K 玩具感时装，用低机位广角和巨型 8-bit 像素道具拍成高质感棚拍大片。"
+    ],
+    "received": [
+      "照片收到啦～我会锁定你的面部识别度与神态，搭配透明 PVC、毛绒厚底靴和巨型像素爱心/游戏 UI 装置，直接出棚拍时尚大片。",
+      "这款风格无需额外参考图，我现在就开始为你拍摄。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/Kawaii Pixelcore × Y2K Toy Pop/02_提示词/98_线上版.md",
+    "source_sha256": "ee468ebeaae8f4e8f6a607e809b92c400a9af217f0830f85c40344a2da72fc4d"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 0
+  },
+  "references": [],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/kawaii-pixelcore-y2k/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": false,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [],
+    "bundled_third_party_assets": []
+  }
+}
