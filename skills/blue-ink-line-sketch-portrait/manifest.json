@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "blue-ink-line-sketch-portrait",
+  "name": "Wibi Style · 天蓝底黑墨线描肖像",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/blue-ink-line-sketch-portrait",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/blue-ink-line-sketch-portrait",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/blue-ink-line-sketch-portrait",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/blue-ink-line-sketch-portrait/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "先发一张清晰的单人自拍、近景或半身照片给我吧～车窗照、餐馆随拍、室内或街角抓拍都可以，杂乱背景会自动清空。",
+      "我会守住你本人的长相、眼型和姿态，用厚重钝感的实黑发团、极细轻灵的游丝黑墨线和角落淡青花草涂鸦，画成 1:1 方形天蓝底黑墨线描肖像。"
+    ],
+    "received": [
+      "照片收到啦～我会保留你本人的五官比例、发型轮廓和手势神态，清空原图杂景，结合内置风格参考为你画成 1:1 天蓝底黑墨线描肖像。",
+      "这款风格已经自带运行参考图，不用额外上传，我现在就开始生成。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/天蓝底黑墨线描肖像/02_提示词/98_线上版.md",
+    "source_sha256": "8cf196b17746184bb5be009134ac23f9f29d4f3ce931f649f04bf182e9cb5176"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 1
+  },
+  "references": [
+    {
+      "file": "assets/references/reference-01.png",
+      "source": "01_风格参考/01_sky-blue-ink-ref.png",
+      "source_sha256": "fdcb72d61f7c64265e53ff96bb76cd518fba7a1626ccf62f402b97dbe773ba87"
+    }
+  ],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/blue-ink-line-sketch-portrait/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": true,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [
+      "assets/references/reference-01.png"
+    ],
+    "bundled_third_party_assets": []
+  }
+}
