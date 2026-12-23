@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "slug": "cinematic-film-still-ozu",
+  "name": "Wibi Style · 电影剧照大片·小津安二郎版",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/cinematic-film-still-ozu",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/cinematic-film-still-ozu",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/cinematic-film-still-ozu",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/cinematic-film-still-ozu/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "先发一张你想做成「小津安二郎版 1959 日式低机位 35mm 老胶片电影剧照」的照片给我吧～",
+      "地铁、公寓客厅、写字楼工位、餐馆聚餐、超市过道、街边小店或楼道等普通日常随手拍都很出片；我会严格保留原图人物相貌、1:1 身材比例与现代真实空间（不硬改榻榻米），转成低机位平视对称、前景门框套框画中画与 1959 Agfacolor 复古红绿胶片静帧，输出 16:9 画布配上下等高黑边。",
+      "底部黑边的电影对白字幕是可替换槽位：你有想写的台词就随图发我，不写的话我按画面细节替你现配一句 10–16 字平静克制的日常对白。"
+    ],
+    "received": [
+      "照片收到啦～我会严格保留你原本的五官神态、身材比例与现代真实场景，做成低机位平视对称、前景套框纵深与 1959 35mm 复古彩色胶片质地的 16:9 上下黑边电影剧照。",
+      "如果你已经附了想放进底部黑边的电影对白字幕，我会逐字排入；没写就直接按画面细节现配一句平静克制的日常台词并马上开始。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/电影剧照大片/02_提示词/98_线上版-小津-v4.md",
+    "source_sha256": "ada7a92d8380f441d3c8906f1e380ab78715c75e3b6537040d8a53429ad3cf6a"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 0
+  },
+  "references": [],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/cinematic-film-still-ozu/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": false,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [],
+    "bundled_third_party_assets": []
+  }
+}
