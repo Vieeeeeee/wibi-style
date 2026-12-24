@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "blue-scribble-anime-ink-portrait",
+  "name": "Wibi Style · 蓝橙涂鸦线动漫肖像",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/blue-scribble-anime-ink-portrait",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/blue-scribble-anime-ink-portrait",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/blue-scribble-anime-ink-portrait",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/blue-scribble-anime-ink-portrait/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "先发一张清晰的单人自拍、半身照或日常抓拍给我吧～戴眼镜、戴帽子、举手动作或者杂乱背景都可以。",
+      "我会帮你把背景清空成极简纯白，保留你的发型轮廓、配饰与神态，重绘成 3:4 竖版蓝橙涂鸦线手绘墨感动漫肖像。"
+    ],
+    "received": [
+      "照片收到啦～我会抓准你的发型、眼镜或穿搭锚点，用蓝黑排线刀切发、三层同心圆蓝橙眼和爆发蓝橙涂鸦线重绘成 3:4 动漫肖像。",
+      "这款风格已经内置运行风格参考图，不用额外上传，我现在就开始画。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/蓝橙涂鸦线动漫肖像/02_提示词/98_线上版.md",
+    "source_sha256": "acc64c32ae2306abb6bc3621b28207c469abcd83282906fe313899852ea8f682"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 1
+  },
+  "references": [
+    {
+      "file": "assets/references/reference-01.png",
+      "source": "01_风格参考/01_blue-scribble-anime-ref.png",
+      "source_sha256": "e0feb63ac07d92a3d25798295f2be47853f7234f7798f912ad48a85ab6932a2b"
+    }
+  ],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/blue-scribble-anime-ink-portrait/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": true,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [
+      "assets/references/reference-01.png"
+    ],
+    "bundled_third_party_assets": []
+  }
+}
