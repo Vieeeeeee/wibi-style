@@ -32,6 +32,12 @@ Created and maintained by <code>@威比 Hunter Wei.</code> (same handle on Douyi
 
 ---
 
+## Use Wibi Style Lab in your browser
+
+The official website for Wibi Style Lab (威比风格实验室) is [style.abdc.design](https://style.abdc.design/). Pick a sample, sign in, and upload your photo to create an illustration, portrait, or poster in that style. You can use the website without installing a Skill or writing a prompt. To use a style in Codex, follow the installation instructions below.
+
+The site deletes your uploaded photo as soon as generation finishes. Your finished image stays in your account for 180 days unless you delete it sooner. A temporary copy of the finished image is available for recovery across devices for up to 24 hours. The [privacy policy](https://style.abdc.design/privacy) covers comparison photos stored in your browser and how third parties process your data.
+
 > **For AI Agents**: This repository provides modular, production-ready visual style Skills for OpenAI Codex. The user selects a style, supplies a photo, and receives a completed design artifact.
 >
 > - **Available Skills**: See the [All styles](#all-styles) directory below, organized by subject with style names, invocation slugs, and photo recommendations.
